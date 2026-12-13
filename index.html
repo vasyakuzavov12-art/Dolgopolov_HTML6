@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TinDog — знакомства для собак</title>
+  <link rel="icon" href="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/paw.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;family=Ubuntu:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>h1, .card h2 { overflow-wrap: anywhere; } .card h2 { font-size: clamp(1.5rem, 2.4vw, 2.5rem); } @media(max-width: 380px){h1{font-size:1.75rem}}</style></head>
+<body>
+<header id="title">
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+    <a class="navbar-brand" href="#title">tindog</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Открыть или закрыть меню" aria-controls="menu" aria-expanded="false"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#footer">Контакты</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Тарифы</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cta">Скачать</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="row">
+    <div class="col-lg-6">
+      <h1>Найдите пару для своего пса рядом с домом.</h1>
+<button type="button" class="btn btn-dark btn-lg download-button" data-bs-toggle="modal" data-bs-target="#demo"><i class="fab fa-apple"></i> Скачать</button>
+<button type="button" class="btn btn-outline-light btn-lg download-button" data-bs-toggle="modal" data-bs-target="#demo"><i class="fab fa-google-play"></i> Скачать</button>
+    </div>
+    <div class="col-lg-6 position-relative text-center">
+      <img class="title-image" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/iphone6.png" alt="Анкета собаки в приложении TinDog">
+    </div>
+  </div>
+</header>
+<main>
+<section id="features" class="row mx-0 gy-4" aria-label="Преимущества">
+  <div class="col-lg-4"><i class="fas fa-check-circle fa-4x"></i><h3>Всё просто</h3><p>Разберётся даже ваш пёс.</p></div>
+  <div class="col-lg-4"><i class="fas fa-bullseye fa-4x"></i><h3>На любой вкус</h3><p>От крошечных чихуахуа до огромных мастифов.</p></div>
+  <div class="col-lg-4"><i class="fas fa-heart fa-4x"></i><h3>С гарантией</h3><p>Если ваш пёс не найдёт пару, мы вернём деньги.</p></div>
+</section>
+<section id="testimonials" data-bs-ride="carousel" data-bs-interval="5000" class="carousel slide" aria-label="Отзывы">
+<div class="carousel-inner">
+  <div class="carousel-item active"><h2>Больше не нужно обнюхивать всех подряд. В TinDog я нашёл самую красивую корги. Гав!</h2><img class="testimonial-image" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/dog-img.jpg" alt=""><em>Пебблс, Нью-Йорк</em></div>
+  <div class="carousel-item"><h2>Раньше мой пёс скучал один. А теперь благодаря TinDog у него, кажется, любовь всей жизни!</h2><img class="testimonial-image" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/lady-img.jpg" alt=""><em>Беверли, Иллинойс</em></div>
+</div>
+<button class="carousel-control-prev" data-bs-target="#testimonials" data-bs-slide="prev" aria-label="Предыдущий отзыв"><span class="carousel-control-prev-icon"></span></button>
+<button class="carousel-control-next" data-bs-target="#testimonials" data-bs-slide="next" aria-label="Следующий отзыв"><span class="carousel-control-next-icon"></span></button>
+</section>
+<div id="press">
+<img class="press-logo" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/TechCrunch.png" alt="TechCrunch">
+<img class="press-logo" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/tnw.png" alt="tnw">
+<img class="press-logo" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/bizinsider.png" alt="bizinsider">
+<img class="press-logo" src="https://vasyakuzavov12-art.github.io/Dolgopolov_HTML5/images/mashable.png" alt="mashable">
+</div>
+<section id="pricing"><h2>Тарифы для каждой собаки</h2><p>Выберите подходящий вариант для себя и своего питомца.</p>
+<div class="card-deck row g-4 mt-3">
+<div class="col-lg-4"><article class="card h-100"><h3 class="card-header">Чихуахуа</h3>
+<div class="card-body d-flex flex-column"><h2>Бесплатно</h2>
+<p>5 совпадений в день</p>
+<p>10 сообщений в день</p>
+<p>Доступ без ограничения по времени</p>
+<button class="btn btn-outline-dark btn-lg mt-auto" data-bs-toggle="modal" data-bs-target="#demo">Регистрация</button></div></article></div>
+<div class="col-lg-4"><article class="card h-100"><h3 class="card-header">Лабрадор</h3>
+<div class="card-body d-flex flex-column"><h2>$49 в месяц</h2>
+<p>Безлимитные совпадения</p>
+<p>Безлимитные сообщения</p>
+<p>Доступ без ограничения по времени</p>
+<button class="btn btn-dark btn-lg mt-auto" data-bs-toggle="modal" data-bs-target="#demo">Регистрация</button></div></article></div>
+<div class="col-lg-4"><article class="card h-100"><h3 class="card-header">Мастиф</h3>
+<div class="card-body d-flex flex-column"><h2>$99 в месяц</h2>
+<p>Приоритет в поиске</p>
+<p>Безлимитные совпадения</p>
+<p>Безлимитные сообщения</p>
+<p>Доступ без ограничения по времени</p>
+<button class="btn btn-dark btn-lg mt-auto" data-bs-toggle="modal" data-bs-target="#demo">Регистрация</button></div></article></div>
+</div></section>
+<section id="cta"><h2>Помогите своему питомцу найти пару уже сегодня!</h2>
+<button type="button" class="btn btn-dark btn-lg download-button" data-bs-toggle="modal" data-bs-target="#demo"><i class="fab fa-apple"></i> Скачать</button>
+<button type="button" class="btn btn-light btn-lg download-button" data-bs-toggle="modal" data-bs-target="#demo"><i class="fab fa-google-play"></i> Скачать</button>
+</section>
+</main>
+<footer id="footer">
+  <a href="https://vk.ru/oleg112002" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+  <a href="https://github.com/vasyakuzavov12-art/Dolgopolov_HTML6" aria-label="GitHub"><i class="fab fa-github"></i></a>
+  <p>© 2018 TinDog</p>
+</footer>
+<div class="modal fade" id="demo" tabindex="-1" aria-labelledby="demoTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 id="demoTitle" class="fs-4">Демоверсия TinDog</h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+    <p class="modal-body">Это учебный проект. Скачать приложение или зарегистрироваться нельзя.</p>
+  </div></div>
+</div>
+</body>
+</html>
